@@ -1,3 +1,6 @@
+# 3.0.1.1-beta
+* Fixed the stamina overlay sometimes covering half a heart more than the current health
+
 # 3.0.1.0-beta
 * Ported 2.1.0.0 changes from 1.21.1
 * The config is now a SERVER config and is synced to clients, so on dedicated servers the stamina bar and sprinting follow the server's values
